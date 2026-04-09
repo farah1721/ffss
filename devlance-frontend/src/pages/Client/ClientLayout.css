@@ -1,0 +1,22 @@
+.client-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #F5EFF1;
+}
+
+.client-main {
+  flex: 1;
+  min-width: 0;
+  transition: margin-left 0.3s;
+}
+
+.client-content {
+  padding: 2rem;
+  min-height: calc(100vh - 70px);
+}
+
+@media (max-width: 1024px) {
+  .client-layout {
+    display: block;
+  }
+}

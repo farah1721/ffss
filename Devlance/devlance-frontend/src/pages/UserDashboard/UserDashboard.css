@@ -1,0 +1,190 @@
+/* User Dashboard Layout */
+.user-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #F5EFF1;
+  padding-top: 70px;
+}
+
+/* Sidebar */
+.user-sidebar {
+  width: 260px;
+  background: #FFFFFF;
+  border-right: 1px solid #E9DDE2;
+  position: fixed;
+  left: 0;
+  top: 70px;
+  bottom: 0;
+  overflow-y: auto;
+  z-index: 100;
+  transition: transform 0.3s ease, width 0.3s ease;
+}
+
+.user-sidebar.collapsed {
+  width: 80px;
+}
+
+.sidebar-nav {
+  padding: 1rem 0;
+}
+
+.sidebar-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  color: #6E5A60;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+  cursor: pointer;
+}
+
+.sidebar-nav-item:hover {
+  background: rgba(200, 29, 58, 0.05);
+  color: #C81D3A;
+}
+
+.sidebar-nav-item.active {
+  background: rgba(200, 29, 58, 0.1);
+  color: #C81D3A;
+  border-left-color: #C81D3A;
+  font-weight: 600;
+}
+
+.sidebar-nav-item .icon {
+  font-size: 1.25rem;
+  min-width: 24px;
+}
+
+.user-sidebar.collapsed .label {
+  display: none;
+}
+
+/* Main Content */
+.user-main {
+  flex: 1;
+  margin-left: 260px;
+  padding: 2rem;
+  transition: margin-left 0.3s ease;
+}
+
+.user-main.full-width {
+  margin-left: 80px;
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  background: #FFFFFF;
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid #E9DDE2;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 32px rgba(200, 29, 58, 0.12);
+}
+
+/* Project Cards */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid #E9DDE2;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 32px rgba(200, 29, 58, 0.12);
+  border-color: #C81D3A;
+}
+
+.project-card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background: linear-gradient(135deg, #F5EFF1 0%, #EFE6EA 100%);
+}
+
+.project-card-content {
+  padding: 1.5rem;
+}
+
+.tech-tag {
+  padding: 0.25rem 0.75rem;
+  background: rgba(200, 29, 58, 0.1);
+  border: 1px solid #C81D3A;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  color: #C81D3A;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #E9DDE2;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #C81D3A 0%, #A3152E 100%);
+  transition: width 0.3s ease;
+}
+
+.status-badge {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.status-badge.active {
+  background: rgba(0, 255, 0, 0.1);
+  color: #00ff00;
+}
+
+.status-badge.pending {
+  background: rgba(255, 165, 0, 0.1);
+  color: #ffa500;
+}
+
+.status-badge.completed {
+  background: rgba(0, 123, 255, 0.1);
+  color: #007bff;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid #E9DDE2;
+}
+
+@media (max-width: 1024px) {
+  .user-sidebar {
+    transform: translateX(-100%);
+  }
+
+  .user-main {
+    margin-left: 0;
+  }
+}

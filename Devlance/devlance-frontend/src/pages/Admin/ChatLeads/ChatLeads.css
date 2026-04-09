@@ -1,0 +1,262 @@
+/* Chat CRM Container */
+.chat-crm-container {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 1.5rem;
+  height: calc(100vh - 200px);
+  min-height: 600px;
+}
+
+/* Leads List */
+.leads-list {
+  background: #FFFFFF;
+  border: 1px solid #E9DDE2;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.leads-list-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid #E9DDE2;
+  background: #F5EFF1;
+}
+
+.leads-list-header h3 {
+  margin: 0;
+  font-size: 1.125rem;
+  color: #2B0F14;
+}
+
+.leads-list-body {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.lead-item {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #E9DDE2;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.lead-item:hover {
+  background: rgba(200, 29, 58, 0.05);
+}
+
+.lead-item.active {
+  background: rgba(200, 29, 58, 0.1);
+  border-left: 3px solid #C81D3A;
+}
+
+.lead-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.lead-name {
+  font-weight: 600;
+  color: #2B0F14;
+  font-size: 0.9375rem;
+}
+
+.lead-time {
+  font-size: 0.75rem;
+  color: #8C7A80;
+}
+
+.lead-preview {
+  font-size: 0.875rem;
+  color: #6E5A60;
+  margin-bottom: 0.5rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lead-item-footer {
+  display: flex;
+  justify-content: flex-start;
+}
+
+/* Chat Box */
+.chat-box {
+  background: #FFFFFF;
+  border: 1px solid #E9DDE2;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid #E9DDE2;
+  background: #F5EFF1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-header h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.125rem;
+  color: #2B0F14;
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+  max-width: 70%;
+}
+
+.message-client {
+  align-self: flex-start;
+}
+
+.message-admin {
+  align-self: flex-end;
+}
+
+.message-content {
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  word-wrap: break-word;
+}
+
+.message-client .message-content {
+  background: #F5EFF1;
+  color: #2B0F14;
+  border-bottom-left-radius: 4px;
+}
+
+.message-admin .message-content {
+  background: #C81D3A;
+  color: #FFFFFF;
+  border-bottom-right-radius: 4px;
+}
+
+.message-time {
+  font-size: 0.75rem;
+  color: #8C7A80;
+  margin-top: 0.25rem;
+  padding: 0 0.5rem;
+}
+
+.message-client .message-time {
+  text-align: left;
+}
+
+.message-admin .message-time {
+  text-align: right;
+}
+
+.chat-input {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #E9DDE2;
+  display: flex;
+  gap: 0.75rem;
+  background: #F5EFF1;
+  align-items: center;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 0.5rem 0.875rem;
+  height: 38px;
+  border: 1px solid #E9DDE2;
+  border-radius: 8px;
+  background: #FFFFFF;
+  color: #2B0F14;
+  font-size: 0.9375rem;
+  outline: none;
+}
+
+.chat-input input:focus {
+  border-color: #C81D3A;
+}
+
+.chat-input input:disabled {
+  background: #F5EFF1;
+  cursor: not-allowed;
+}
+
+.btn-send {
+  padding: 0.5rem 1.25rem;
+  height: 38px;
+  background: #C81D3A;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.125rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-send:hover:not(:disabled) {
+  background: #A01630;
+}
+
+.btn-send:disabled {
+  background: #E9DDE2;
+  cursor: not-allowed;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #8C7A80;
+  text-align: center;
+  padding: 2rem;
+}
+
+.empty-state h3 {
+  margin: 0 0 0.5rem 0;
+  color: #2B0F14;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .chat-crm-container {
+    grid-template-columns: 300px 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .chat-crm-container {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .leads-list {
+    max-height: 400px;
+  }
+
+  .chat-box {
+    min-height: 500px;
+  }
+
+  .message {
+    max-width: 85%;
+  }
+}

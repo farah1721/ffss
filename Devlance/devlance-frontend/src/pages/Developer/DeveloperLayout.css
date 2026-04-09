@@ -1,0 +1,29 @@
+.developer-layout {
+  min-height: 100vh;
+  background: #F5EFF1;
+}
+
+.developer-main {
+  margin-left: 260px;
+  transition: margin-left 0.3s;
+}
+
+.developer-main.sidebar-collapsed {
+  margin-left: 80px;
+}
+
+.developer-content {
+  margin-top: 70px;
+  padding: 2rem;
+  min-height: calc(100vh - 70px);
+}
+
+@media (max-width: 1024px) {
+  .developer-main {
+    margin-left: 0;
+  }
+  
+  .developer-main.sidebar-collapsed {
+    margin-left: 0;
+  }
+}

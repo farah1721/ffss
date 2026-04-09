@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+<<<<<<< HEAD
+      <module fileurl="file://$PROJECT_DIR$/.idea/Devlance.iml" filepath="$PROJECT_DIR$/.idea/Devlance.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/Devlance-Project.iml" filepath="$PROJECT_DIR$/.idea/Devlance-Project.iml" />
+>>>>>>> 5505092a8288cf71ae19ffa72cf7074238d7f4e7
+    </modules>
+  </component>
+</project>
